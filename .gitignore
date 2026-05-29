@@ -1,0 +1,19 @@
+# Environments
+venv/
+env/
+.env
+
+# Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# Data
+data/
+*.sqlite3
+chroma_db/
+
+# OS Files
+.DS_Store
+Thumbs.db

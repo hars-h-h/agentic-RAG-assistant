@@ -1,0 +1,13 @@
+google-genai
+chromadb
+sentence-transformers
+rank-bm25
+ragas
+datasets
+langchain-google-genai
+langchain<0.3.0
+langchain-community<0.3.0
+langchain-core<0.3.0
+PyPDF2
+nltk
+requests
